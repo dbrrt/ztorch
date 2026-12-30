@@ -1,0 +1,12 @@
+# Zig build and cache artifacts
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Spec Kit configuration & specification artifacts (excluded from git tree)
+.specify/
+specs/
+spec/
+
+# macOS / editor metadata
+.DS_Store
